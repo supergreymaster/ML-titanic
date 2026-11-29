@@ -1,0 +1,12 @@
+# Требуемые библиотеки и их версии
+numpy
+matplotlib
+scikit-learn
+pandas
+plotly
+xgboost
+catboost
+
+# Дополнительные библиотеки
+Jupyter
+seaborn
